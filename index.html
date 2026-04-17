@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Sac Chic Shop | Luxe & Élégance</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (icônes) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- Bouton WhatsApp flottant (boule fixe) -->
+    <a href="https://wa.me/212772467775" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- En-tête & navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Sac Chic Shop</h1>
+                <p class="tagline">L'élégance à portée de main</p>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                    <li><a href="#sacs" class="nav-link">Sac</a></li>
+                    <li><a href="#bijoux" class="nav-link">Bijou</a></li>
+                    <li><a href="#montres" class="nav-link">Montre</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section Accueil avec image de fond -->
+        <section id="accueil" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h2>Sac Chic Shop</h2>
+                <p>Découvrez notre collection exclusive de sacs, bijoux et montres de luxe</p>
+                <a href="#sacs" class="btn-primary">Explorer la collection</a>
+            </div>
+        </section>
+
+        <!-- Section Sacs -->
+        <section id="sacs" class="products-section">
+            <div class="container">
+                <h2 class="section-title">Nos Sacs</h2>
+                
+                <!-- Sous-catégorie Hermès -->
+                <div class="subcategory">
+                    <h3>Hermès</h3>
+                    <div class="products-grid" id="sacs-hermes-grid"></div>
+                </div>
+
+                <!-- Sous-catégorie Fendi -->
+                <div class="subcategory">
+                    <h3>Fendi</h3>
+                    <div class="products-grid" id="sacs-fendi-grid"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Bijoux -->
+        <section id="bijoux" class="products-section alt-bg">
+            <div class="container">
+                <h2 class="section-title">Nos Bijoux</h2>
+                <div class="subcategory">
+                    <h3>Cartier</h3>
+                    <div class="products-grid" id="bijoux-grid"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Montres -->
+        <section id="montres" class="products-section">
+            <div class="container">
+                <h2 class="section-title">Nos Montres</h2>
+                <div class="subcategory">
+                    <h3>Rolex</h3>
+                    <div class="products-grid" id="montres-rolex-grid"></div>
+                </div>
+                <div class="subcategory">
+                    <h3>Rolex Boss</h3>
+                    <div class="products-grid" id="montres-rolexboss-grid"></div>
+                </div>
+                <div class="subcategory">
+                    <h3>Casio</h3>
+                    <div class="products-grid" id="montres-casio-grid"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page avec réseaux sociaux -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Sac Chic Shop</h3>
+                    <p>Luxe & Authenticité</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://wa.me/212772467775" target="_blank" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/sac_chic5" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/people/Sac-chic5/61583989801824" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+             <a href="https://www.tiktok.com/@sac.chic55?_r=1&_t=ZS-95apqX8OFNY" target="_blank" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                </div>
+                <p class="copyright">&copy; 2025 Sac Chic Shop - Tous droits réservés</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
